@@ -1,0 +1,12 @@
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.streamlit/
