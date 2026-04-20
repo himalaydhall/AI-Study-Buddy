@@ -232,6 +232,3 @@ The repository currently contains:
 
 It is best understood as a strong educational prototype and portfolio project, with clear room to grow into a more fully featured document intelligence system.
 
-## Suggested GitHub Description
-
-`An agentic RAG study assistant built with LangGraph, ChromaDB, Groq, and Streamlit for AI/ML question answering.`
